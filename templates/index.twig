@@ -1,0 +1,64 @@
+{% extends 'dashboard.twig' %}
+
+{% block topcontrols %}
+<div class="row">
+    <div class="col s12">
+        {% include "@CoreHome/_periodSelect.twig" %}
+    </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="row" id="multiSiteTopPages">
+    <div class="col s12">
+
+        {% if sitesData is empty %}
+            <div class="card">
+                <div class="card-content">
+                    <p class="mstp-no-data">{{ 'MultiSiteTopPages_NoSites'|translate }}</p>
+                </div>
+            </div>
+        {% else %}
+            <div class="mstp-grid">
+                {% for site in sitesData %}
+                    <div class="mstp-card card">
+                        <div class="mstp-card-header">
+                            <span class="mstp-site-name" title="{{ site.name|e }}">
+                                {{- site.name|e -}}
+                            </span>
+                            <span class="mstp-site-id">#{{ site.idSite }}</span>
+                        </div>
+                        <div class="mstp-card-body">
+                            {% if site.error %}
+                                <p class="mstp-error">{{ 'MultiSiteTopPages_LoadError'|translate }}</p>
+                            {% elseif site.pages is empty %}
+                                <p class="mstp-no-data">{{ 'MultiSiteTopPages_NoData'|translate }}</p>
+                            {% else %}
+                                <ol class="mstp-page-list">
+                                    {% for page in site.pages %}
+                                        {% set reportUrl = 'index.php?module=CoreHome&action=index'
+                                            ~ '&idSite=' ~ site.idSite
+                                            ~ '&period=' ~ period
+                                            ~ '&date=' ~ date
+                                            ~ '#?category=General_Actions&subcategory=Actions_SubmenuPageTitles' %}
+                                        <li class="mstp-page-item">
+                                            <span class="mstp-rank">{{ loop.index }}</span>
+                                            <a class="mstp-page-label"
+                                               href="{{ reportUrl }}"
+                                               title="{{ page.label|e }}">
+                                                {{- page.label|e -}}
+                                            </a>
+                                            <span class="mstp-page-hits">{{ page.nb_hits }}</span>
+                                        </li>
+                                    {% endfor %}
+                                </ol>
+                            {% endif %}
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+    </div>
+</div>
+{% endblock %}

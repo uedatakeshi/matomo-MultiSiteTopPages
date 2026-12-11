@@ -1,0 +1,11 @@
+{
+    "MultiSiteTopPages": {
+        "MenuTitle": "Top Pages by Site",
+        "PageTitle": "Top Pages by Site",
+        "NoSites":   "No sites available.",
+        "NoData":    "No data for this period.",
+        "LoadError": "Could not load data for this site.",
+        "Apply":     "Apply",
+        "PageViews": "Page views"
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "MultiSiteTopPages",
+  "version": "0.1.0",
+  "description": "Displays top 5 most viewed pages per site.",
+  "theme": false,
+  "require": {
+    "matomo": ">=5.0.0-b1,<7.0.0-b1"
+  },
+  "authors": [
+    {
+      "name": "Takeshi Ueda",
+      "homepage": "https://github.com/uedatakeshi"
+    }
+  ],
+  "license": "GPL v3+"
+}
