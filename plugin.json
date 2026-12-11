@@ -1,8 +1,9 @@
 {
   "name": "MultiSiteTopPages",
   "version": "0.1.0",
-  "description": "Displays top 5 most viewed pages per site.",
+  "description": "Displays top 5 most viewed pages per site. Maintained by Takeshi Ueda (DATA TREK, Inc. / Binnacle Inc.) & Japan Matomo User Group.",
   "theme": false,
+  "homepage": "https://matomo.jp/",
   "require": {
     "matomo": ">=5.0.0-b1,<7.0.0-b1"
   },
@@ -10,7 +11,18 @@
     {
       "name": "Takeshi Ueda",
       "homepage": "https://github.com/uedatakeshi"
+    },
+    {
+      "name": "DATA TREK, Inc. / Binnacle Inc.",
+      "homepage": "https://github.com/uedatakeshi/matomo-MultiSiteTopPages"
+    },
+    {
+      "name": "Japan Matomo User Group",
+      "homepage": "https://matomo.jp/"
     }
   ],
+  "support": {
+    "issues": "https://github.com/uedatakeshi/matomo-MultiSiteTopPages/issues"
+  },
   "license": "GPL v3+"
 }
