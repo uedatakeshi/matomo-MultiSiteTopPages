@@ -32,3 +32,8 @@ When managing multiple websites in Matomo, checking top-performing pages one sit
 ## License
 
 GPL v3+
+
+## 日本語概要
+
+複数サイトごとのページ別PVランキング（TOP5）をカード形式で一覧表示するMatomoプラグインです。
+日本Matomoユーザー会（Japan Matomo User Group）による国内でのMatomo普及活動の一環として公開しています。
