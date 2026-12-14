@@ -2,6 +2,7 @@
   "name": "MultiSiteTopPages",
   "version": "0.1.0",
   "description": "Displays top 5 most viewed pages per site. Maintained by Takeshi Ueda (DATA TREK, Inc. / Binnacle Inc.) & Japan Matomo User Group.",
+  "keywords": ["multisite", "top pages", "pageviews", "dashboard"],
   "theme": false,
   "homepage": "https://matomo.jp/",
   "require": {
